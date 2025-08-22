@@ -1,0 +1,7 @@
+0 Paloma
+1 Gorrion
+2 Loro
+3 Cóndor
+4 Cuy
+5 Perro
+6 Gato
